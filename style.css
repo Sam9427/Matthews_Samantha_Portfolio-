@@ -1,0 +1,32 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: #001f3f; /* navy blue */
+  margin: 0;
+  padding: 20px;
+}
+
+/* Header and Navigation */
+header {
+  margin-bottom: 30px;
+}
+
+nav a {
+  color: #00bfff; /* baby blue */
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main Content */
+main h2 {
+  color: #001f3f; /* navy blue */
+}
+
+img {
+  border-radius: 10px;
+}
