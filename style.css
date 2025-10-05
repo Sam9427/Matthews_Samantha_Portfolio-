@@ -1,32 +1,118 @@
-/* General Styles */
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Colors */
+:root {
+  --baby-pink: #FFC0CB;
+  --soft-cream: #FFF5F7;
+  --muted-lavender: #E6E6FA;
+  --text-color: #333333;
+}
+
+/* Body & fonts */
 body {
   font-family: Arial, sans-serif;
-  background-color: white;
-  color: #001f3f; /* navy blue */
-  margin: 0;
+  background-color: var(--soft-cream);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   padding: 20px;
+  background-color: var(--baby-pink);
 }
 
-/* Header and Navigation */
-header {
-  margin-bottom: 30px;
+.nav-logo {
+  font-weight: bold;
+  font-size: 1.5rem;
 }
 
-nav a {
-  color: #00bfff; /* baby blue */
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
   text-decoration: none;
-  margin: 0 10px;
+  color: var(--text-color);
+  font-weight: 500;
 }
 
-nav a:hover {
-  text-decoration: underline;
+.nav-links a:hover {
+  color: var(--muted-lavender);
 }
 
-/* Main Content */
-main h2 {
-  color: #001f3f; /* navy blue */
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: var(--muted-lavender);
 }
 
-img {
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* About Page */
+.about-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.headshot {
+  max-width: 200px;
   border-radius: 10px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Projects Page */
+.projects-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+}
+
+.project-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.project-card h2 {
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  margin-bottom: 20px;
+}
+
+/* Embedded iframes */
+.project-card iframe {
+  border-radius: 8px;
 }
